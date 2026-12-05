@@ -4,6 +4,10 @@ GenVix is an open-source Python framework for programmatic 3D animation and tech
 
 **Start here:** [Install the Windows preview](https://github.com/jeremylongworth-source/Genvix/wiki/Getting-Started) · [Render your first PNG](https://github.com/jeremylongworth-source/Genvix/wiki/First-PNG) · [Download v0.1.0a24](https://github.com/jeremylongworth-source/Genvix/releases/tag/v0.1.0a24)
 
+## GenVix showcase
+
+[Watch the GenVix showcase on YouTube](https://www.youtube.com/watch?v=1ENCDJKuFjk&list=PLLoNccS8p6-w), starting with *Precision in Motion*. The series shows development work. To try the public Windows prerelease, follow [Getting started](https://github.com/jeremylongworth-source/Genvix/wiki/Getting-Started).
+
 ## Documentation
 
 - [Scene files](https://github.com/jeremylongworth-source/Genvix/wiki/Scene-Files): understand the example and find the published schemas.
